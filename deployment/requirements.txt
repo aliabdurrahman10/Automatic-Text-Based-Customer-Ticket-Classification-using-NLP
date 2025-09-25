@@ -1,0 +1,8 @@
+
+# Minimal runtime deps for inference in a CPU Space
+tensorflow-cpu>=2.13,<2.17
+tensorflow-hub>=0.14.0
+gradio>=4.0.0
+huggingface-hub>=0.23.0
+numpy>=1.23
+pandas>=1.5
